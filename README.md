@@ -1,7 +1,7 @@
 # 🏭 Lean Multi-Agent OS
 
 **An open-source operating system for running a team of AI agents with Lean manufacturing discipline.**
-Built and used daily by [Terry Davis](https://github.com/<GITHUB_USERNAME>), an operations leader who runs several AI assistants as a daily virtual staff.
+Built and used daily by [Terry Davis](https://github.com/davister05), an operations leader who runs several AI assistants as a daily virtual staff.
 
 > Treat your AI agents like a production floor: standard work, visual status, stop-the-line on defects, and pilot before rollout.
 
@@ -93,8 +93,8 @@ lean-multi-agent-os/
 
 ## Related
 
-- [voice-handoff-ux-demo](https://github.com/<GITHUB_USERNAME>/voice-handoff-ux-demo) — direct voice-to-bot handoff prototype and product critiques
-- [ops-floor-toolkit](https://github.com/<GITHUB_USERNAME>/ops-floor-toolkit) — shift operations templates and browser demo
+- [voice-handoff-ux-demo](https://github.com/davister05/voice-handoff-ux-demo) — direct voice-to-bot handoff prototype and product critiques
+- [ops-floor-toolkit](https://github.com/davister05/ops-floor-toolkit) — shift operations templates and browser demo
 
 ## License
 
