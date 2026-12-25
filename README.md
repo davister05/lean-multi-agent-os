@@ -99,3 +99,10 @@ lean-multi-agent-os/
 ## License
 
 MIT © 2026 Terry Davis
+---
+
+### Need a Custom Tool or Automation Like This?
+
+Need a practical Lean workflow automation, QA lint check, or ops dashboard wired up for your team? I build scoped Python data-cleanup scripts, Google Sheets/Zapier/Make automations, KPI dashboards, and lightweight custom web tools with fast 24–48 hr turnaround.
+
+**[View services & book directly on Contra (0% commission) →](https://contra.com/terry_davis_as42l2tr)**
